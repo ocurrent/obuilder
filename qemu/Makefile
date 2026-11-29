@@ -108,7 +108,7 @@ openbsd: openbsd-80-amd64-ocaml-4.14.qcow2 openbsd-80-amd64-ocaml-5.5.qcow2
 openbsd-80-amd64-ocaml-5.5.qcow2: openbsd-80-amd64-ocaml-5.5.2.qcow2
 	ln -sf $< $@
 
-openbsd-80-amd64-ocaml-4.14.qcow2: openbsd-80-amd64-ocaml-4.14.4.qcow2
+openbsd-80-amd64-ocaml-4.14.qcow2: openbsd-80-amd64-ocaml-4.14.5.qcow2
 	ln -sf $< $@
 
 openbsd-80-amd64-ocaml-%.qcow2: tftp/auto_install tftp/bsd.rd tftp/etc/boot.conf mirror%
